@@ -1,0 +1,19 @@
+body.auth-background {
+    background-color: #f8f9fa; /* Màu nền xám nhạt của Bootstrap */
+}
+
+.auth-card {
+    max-width: 450px;
+    margin: 5rem auto; /* Căn giữa và tạo khoảng cách */
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+.app-logo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #343a40;
+    text-decoration: none;
+    letter-spacing: -1.5px;
+}
